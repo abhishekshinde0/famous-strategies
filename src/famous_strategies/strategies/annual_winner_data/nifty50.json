@@ -1,0 +1,212 @@
+[
+{
+"symbol": "BSES",
+"name": "BSES",
+"gain": 0.5382,
+"in": "1997-01-01",
+"out": "1998-01-01"
+},
+{
+"symbol": "PONDS",
+"name": "Pond's (India)",
+"gain": 1.4443,
+"in": "1998-01-01",
+"out": "1999-01-01"
+},
+{
+"symbol": "INFOSYSTCH",
+"name": "Infosys Technologies",
+"gain": 1.3915,
+"in": "1999-01-01",
+"out": "2000-01-03"
+},
+{
+"symbol": "INFOSYSTCH",
+"name": "Infosys Technologies",
+"gain": 8.7492,
+"in": "2000-01-03",
+"out": "2001-01-01"
+},
+{
+"symbol": "HDFC",
+"name": "HDFC",
+"gain": 0.9937,
+"in": "2001-01-01",
+"out": "2002-01-01"
+},
+{
+"symbol": "BAJAJAUTO",
+"name": "Bajaj Auto",
+"gain": 0.6642,
+"in": "2002-01-01",
+"out": "2003-01-01"
+},
+{
+"symbol": "SCI",
+"name": "Shipping Corporation of India",
+"gain": 1.2314,
+"in": "2003-01-01",
+"out": "2004-01-01"
+},
+{
+"symbol": "ORIENTBANK",
+"name": "Oriental Bank of Commerce",
+"gain": 4.1549,
+"in": "2004-01-01",
+"out": "2005-01-03"
+},
+{
+"symbol": "BHARTI",
+"name": "Bharti Tele-Ventures",
+"gain": 1.0585,
+"in": "2005-01-03",
+"out": "2006-01-02"
+},
+{
+"symbol": "DABUR",
+"name": "Dabur India",
+"gain": 1.2532,
+"in": "2006-01-02",
+"out": "2007-01-02"
+},
+{
+"symbol": "ACC",
+"name": "ACC",
+"gain": 1.0344,
+"in": "2007-01-02",
+"out": "2008-01-01"
+},
+{
+"symbol": "REL",
+"name": "Reliance Energy",
+"gain": 3.1062,
+"in": "2008-01-01",
+"out": "2009-01-01"
+},
+{
+"symbol": "HINDUNILVR",
+"name": "Hindustan Unilever",
+"gain": 0.1713,
+"in": "2009-01-01",
+"out": "2010-01-04"
+},
+{
+"symbol": "TATAMOTORS",
+"name": "Tata Motors",
+"gain": 3.9518,
+"in": "2010-01-04",
+"out": "2011-01-03"
+},
+{
+"symbol": "TATAMOTORS",
+"name": "Tata Motors",
+"gain": 0.6529,
+"in": "2011-01-03",
+"out": "2012-01-02"
+},
+{
+"symbol": "HINDUNILVR",
+"name": "Hindustan Unilever",
+"gain": 0.302,
+"in": "2012-01-02",
+"out": "2013-01-01"
+},
+{
+"symbol": "IDFC",
+"name": "IDFC",
+"gain": 0.8691,
+"in": "2013-01-01",
+"out": "2014-01-01"
+},
+{
+"symbol": "HCLTECH",
+"name": "HCL Technologies",
+"gain": 1.0406,
+"in": "2014-01-01",
+"out": "2015-01-01"
+},
+{
+"symbol": "AXISBANK",
+"name": "Axis Bank",
+"gain": 0.933,
+"in": "2015-01-01",
+"out": "2016-01-01"
+},
+{
+"symbol": "MARUTI",
+"name": "Maruti Suzuki India",
+"gain": 0.3881,
+"in": "2016-01-01",
+"out": "2017-01-02"
+},
+{
+"symbol": "HINDALCO",
+"name": "Hindalco Industries",
+"gain": 0.8295,
+"in": "2017-01-02",
+"out": "2018-01-01"
+},
+{
+"symbol": "BAJFINANCE",
+"name": "Bajaj Finance",
+"gain": 1.0858,
+"in": "2018-01-01",
+"out": "2019-01-01"
+},
+{
+"symbol": "BAJFINANCE",
+"name": "Bajaj Finance",
+"gain": 0.5057,
+"in": "2019-01-01",
+"out": "2020-01-01"
+},
+{
+"symbol": "BAJFINANCE",
+"name": "Bajaj Finance",
+"gain": 0.6009,
+"in": "2020-01-01",
+"out": "2021-01-01"
+},
+{
+"symbol": "DIVISLAB",
+"name": "Divi's Laboratories",
+"gain": 1.0814,
+"in": "2021-01-01",
+"out": "2022-01-03"
+},
+{
+"symbol": "TATAMOTORS",
+"name": "Tata Motors",
+"gain": 1.6239,
+"in": "2022-01-03",
+"out": "2023-01-02"
+},
+{
+"symbol": "ADANIENT",
+"name": "Adani Enterprises",
+"gain": 1.2571,
+"in": "2023-01-02",
+"out": "2024-01-01"
+},
+{
+"symbol": "TATAMOTORS",
+"name": "Tata Motors",
+"gain": 1.0104,
+"in": "2024-01-01",
+"out": "2025-01-01"
+},
+{
+"symbol": "TRENT",
+"name": "Trent",
+"gain": 1.3317,
+"in": "2025-01-01",
+"out": "2026-01-01"
+},
+{
+"symbol": "SHRIRAMFIN",
+"name": "Shriram Finance",
+"gain": 0.724,
+"in": "2026-01-01",
+"out": null
+}
+]

@@ -1,0 +1,16 @@
+__pycache__/
+*.pyc
+.pytest_cache/
+*.egg-info/
+build/
+dist/
+.venv/
+.env
+.streamlit/secrets.toml
+# Notes written by local tooling, not part of the project
+Working Notes.md
+.claude/
+20[0-9][0-9]-*_*.md
+# Strategies waiting for approval, and their local preview
+drafts/
+preview/

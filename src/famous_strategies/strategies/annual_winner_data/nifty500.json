@@ -1,0 +1,198 @@
+[
+{
+"symbol": "HCL-HP",
+"name": "HCL Infosystems",
+"gain": 12.8242,
+"in": "1999-01-01",
+"out": "2000-01-03"
+},
+{
+"symbol": "HIMACHLFUT",
+"name": "Himachal Futuristic Communications",
+"gain": 18.9159,
+"in": "2000-01-03",
+"out": "2001-01-01"
+},
+{
+"symbol": "SQUAREDBIO",
+"name": "Origin Agrostar",
+"gain": 2.0337,
+"in": "2001-01-01",
+"out": "2001-06-26"
+},
+{
+"symbol": "IBP",
+"name": "IBP",
+"gain": 1.8601,
+"in": "2002-01-01",
+"out": "2003-01-01"
+},
+{
+"symbol": "BEML",
+"name": "BEML",
+"gain": 3.5629,
+"in": "2003-01-01",
+"out": "2004-01-01"
+},
+{
+"symbol": "SESAGOA",
+"name": "Sesa Goa",
+"gain": 7.6062,
+"in": "2004-01-01",
+"out": "2005-01-03"
+},
+{
+"symbol": "THIRUSUGAR",
+"name": "Thiru Arooran Sugars",
+"gain": 2.9595,
+"in": "2005-01-03",
+"out": "2006-01-02"
+},
+{
+"symbol": "GESCOCORP",
+"name": "Gesco Corporation",
+"gain": 6.5663,
+"in": "2006-01-02",
+"out": "2007-01-02"
+},
+{
+"symbol": "LUMAXIND",
+"name": "Lumax Industries",
+"gain": 3.1792,
+"in": "2007-01-02",
+"out": "2008-01-01"
+},
+{
+"symbol": "RNRL",
+"name": "Reliance Natural Resources",
+"gain": 7.223,
+"in": "2008-01-01",
+"out": "2009-01-01"
+},
+{
+"symbol": "HINDUNILVR",
+"name": "Hindustan Unilever",
+"gain": 0.1713,
+"in": "2009-01-01",
+"out": "2010-01-04"
+},
+{
+"symbol": "STRTECH",
+"name": "Sterlite Technologies",
+"gain": 4.7335,
+"in": "2010-01-04",
+"out": "2011-01-03"
+},
+{
+"symbol": "VIPIND",
+"name": "VIP Industries",
+"gain": 2.8966,
+"in": "2011-01-03",
+"out": "2012-01-02"
+},
+{
+"symbol": "AMTEKINDIA",
+"name": "Amtek India",
+"gain": 1.7836,
+"in": "2012-01-02",
+"out": "2013-01-01"
+},
+{
+"symbol": "ADVANTA",
+"name": "Advanta",
+"gain": 3.1249,
+"in": "2013-01-01",
+"out": "2014-01-01"
+},
+{
+"symbol": "FINPIPE",
+"name": "Finolex Industries",
+"gain": 1.7258,
+"in": "2014-01-01",
+"out": "2015-01-01"
+},
+{
+"symbol": "CENTURYPLY",
+"name": "Century Plyboards",
+"gain": 5.2539,
+"in": "2015-01-01",
+"out": "2016-01-01"
+},
+{
+"symbol": "RAJESHEXPO",
+"name": "Rajesh Exports",
+"gain": 3.793,
+"in": "2016-01-01",
+"out": "2017-01-02"
+},
+{
+"symbol": "VEDL",
+"name": "Vedanta",
+"gain": 1.391,
+"in": "2017-01-02",
+"out": "2018-01-01"
+},
+{
+"symbol": "IBVENTURES",
+"name": "Indiabulls Ventures",
+"gain": 11.9488,
+"in": "2018-01-01",
+"out": "2019-01-01"
+},
+{
+"symbol": "MERCK",
+"name": "Merck",
+"gain": 1.3871,
+"in": "2019-01-01",
+"out": "2020-01-01"
+},
+{
+"symbol": "ADANIGREEN",
+"name": "Adani Green Energy",
+"gain": 2.9773,
+"in": "2020-01-01",
+"out": "2021-01-01"
+},
+{
+"symbol": "ADANIGREEN",
+"name": "Adani Green Energy",
+"gain": 5.3238,
+"in": "2021-01-01",
+"out": "2022-01-03"
+},
+{
+"symbol": "TTML",
+"name": "Tata Teleservices (Maharashtra)",
+"gain": 24.956,
+"in": "2022-01-03",
+"out": "2023-01-02"
+},
+{
+"symbol": "MAZDOCK",
+"name": "Mazagon Dock Shipbuilders",
+"gain": 1.8449,
+"in": "2023-01-02",
+"out": "2024-01-01"
+},
+{
+"symbol": "BSE",
+"name": "BSE",
+"gain": 3.0763,
+"in": "2024-01-01",
+"out": "2025-01-01"
+},
+{
+"symbol": "GVT&D",
+"name": "GE Vernova T&D India",
+"gain": 3.1242,
+"in": "2025-01-01",
+"out": "2026-01-01"
+},
+{
+"symbol": "FORCEMOT",
+"name": "Force Motors",
+"gain": 2.1579,
+"in": "2026-01-01",
+"out": null
+}
+]
